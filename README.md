@@ -17,12 +17,12 @@
 ### 今日天气
 
 <!--START_WEATHER-->
-GuangZhou ✨ 
-🌡+16°C 74% moon:🌓
+GuangZhou 🌦️ 
+🌡+15°C 80% moon:🌓
 🌄06:34:37 🌇18:09:32
 
-Wuhan 🌨️ 
-🌡-1°C 93% moon:🌓
+Wuhan ✨ 
+🌡+-0°C 87% moon:🌓
 🌄06:44:55 🌇17:51:24
 <!--END_WEATHER-->
 
@@ -35,7 +35,7 @@ Wuhan 🌨️
 
 <!--START_SECTION:progressBar-->
 
-- ⏳ Year Progress  🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌗🌑🌑  95.5549 %
+- ⏳ Year Progress  🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌗🌑🌑  95.7381 %
 
 <!--END_SECTION:progressBar-->
 
