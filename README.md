@@ -18,11 +18,11 @@
 
 <!--START_WEATHER-->
 GuangZhou ☀️ 
-🌡+7°C 61% moon:🌔
+🌡+5°C 67% moon:🌔
 🌄06:37:19 🌇18:11:45
 
 Wuhan ✨ 
-🌡+0°C 77% moon:🌔
+🌡+-0°C 78% moon:🌔
 🌄06:47:43 🌇17:53:31
 <!--END_WEATHER-->
 
@@ -35,7 +35,7 @@ Wuhan ✨
 
 <!--START_SECTION:progressBar-->
 
-- ⏳ Year Progress  🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌗  96.9013 %
+- ⏳ Year Progress  🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌕🌗  96.9514 %
 
 <!--END_SECTION:progressBar-->
 
